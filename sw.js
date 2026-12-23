@@ -1,4 +1,4 @@
-const prefix='wardly-'+self.registration.scope+'-',version=prefix+'82bbdd1d-1891-4a64-81f6-926ca07a5212'
+const prefix='wardly-'+self.registration.scope+'-',version=prefix+'9b54ca7a-3bfb-467b-a27b-c4f194ee1534'
 const urls=["icon-180.png","icon-192.png","icon-512.png","app.webmanifest","index.html","vision0.bin","vision12000000.bin","vision24000000.bin","vision36000000.bin","vision48000000.bin","vision60000000.bin","vision72000000.bin","vision84000000.bin","wasm0.bin","u2netp0.bin"].map(f=>new URL(f,self.registration.scope).href)
 self.oninstall=e=>e.waitUntil((async()=>{
  const cache=await caches.open(version)
